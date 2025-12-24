@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | ISAF Advisors</title>
+  <meta name="description" content="Reach ISAF Advisors – email, phone, and office address in Jaipur." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-container">
+      <a class="logo" href="index.html"><img src="final_logo.png" alt="ISAF Advisors Logo" /></a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+      <label for="nav-toggle" class="nav-toggle-btn"><span></span><span></span><span></span></label>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contact -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container narrow">
+      <h2 id="contact-title">Contact Us</h2>
+
+      <form class="contact-form" action="#" method="post" aria-label="Contact form">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="form-row">
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+        <div class="form-row">
+          <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+
+      <div class="contact-details">
+        <p><strong>Email:</strong> <a href="mailto:isafadvisors@gmail.com">isafadvisors@gmail.com</a> &nbsp;|&nbsp; <a href="mailto:office@isaf.co.in">office@isaf.co.in</a></p>
+        <p><strong>Phone:</strong> <a href="tel:01414877160">0141‑4877160</a></p>
+        <p><strong>Address:</strong> 5F‑13&amp;14, Mahima Trinity, Swej Farm, Jaipur‑302019</p>
+      </div>
+
+      <!-- Optional map image -->
+      <div class="map">
+        <img src="map-jaipur.jpg" alt="Map to ISAF Advisors office (Jaipur)" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; 2025 ISAF Advisors Private Limited. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
